@@ -1,0 +1,6 @@
+Respuesta del servidor al POST /registro:
+{
+  "estado": "Datos recibidos correctamente",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}

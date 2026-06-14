@@ -1,0 +1,2 @@
+Incidencia: Error Cannot find module 'express'
+Solución: npm install express

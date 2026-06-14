@@ -1,0 +1,14 @@
+Pregunta 1: ¿Qué es JSON?
+Respuesta: B. Un formato de intercambio de datos usado entre aplicaciones
+
+JSON es un formato de texto para intercambiar datos entre aplicaciones y servidores
+
+Pregunta 2: ¿Qué permite express.json() en una aplicación Express?
+Respuesta: B. Leer datos enviados en formato JSON en una petición
+
+express.json() es un middleware que parsea el JSON del body
+
+Pregunta 3: ¿Dónde se encuentran los datos enviados en una petición POST cuando usamos Express?
+Respuesta: B. req.body
+
+Los datos del POST quedan en req.body después de usar express.json()

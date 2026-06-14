@@ -1,0 +1,8 @@
+Es importante que las plataformas tecnológicas reciban reportes estructurados porque permiten procesar la información de forma automática y rápida. 
+Cuando los datos vienen con campos como "tipo" y "descripcion", el sistema puede clasificar las incidencias sin confusión. 
+Esto ayuda a que los equipos de soporte prioricen los problemas más urgentes. 
+Una estructura JSON evita errores de interpretación que habría con texto libre. 
+Además facilita guardar los reportes en bases de datos para hacer estadísticas después. 
+Sin estructura sería difícil filtrar por tipo de problema o zona. 
+Los ciudadanos también se benefician porque saben exactamente qué datos enviar. 
+En resumen, la información estructurada hace que la plataforma sea más eficiente y útil para todos.
